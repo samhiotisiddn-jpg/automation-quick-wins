@@ -27,13 +27,13 @@ Before discussing a build, measure:
 - M = additional monthly operating cost.
 - I = one-time implementation cost.
 
-Monthly hours saved = N × max(0, t0 - t1) / 60.
+Monthly hours saved = N × (t0 - t1) / 60. A negative value means the workflow consumes more time after the change.
 
-Monthly net benefit = hours saved × C - M.
+Estimated monthly capacity value = hours saved × C. Estimated net benefit = capacity value - M. Time saved is not guaranteed cash savings; actual cash impact depends on how freed capacity is used.
 
 Simple payback in months = I / monthly net benefit, when benefit is greater than zero. A nonpositive result is a reason to reconsider the build, not a reason to inflate the estimate.
 
-Example for illustration only: 80 enquiries per month, 12 minutes reduced to 5, A$35/hour, A$0 added monthly cost. The estimate is 9.33 hours and approximately A$327 per month before other costs. Actual results depend on measured volume, error rate, access and operating expenses. We do not guarantee savings.
+Example for illustration only: 80 enquiries per month, 12 minutes reduced to 5, A$35/hour, A$0 added monthly cost. The estimate is 9.33 hours and approximately A$327 per month of staff capacity value before other costs. Actual results depend on measured volume, error rate, access and operating expenses. We do not guarantee savings.
 
 ## Start a scoped enquiry
 
