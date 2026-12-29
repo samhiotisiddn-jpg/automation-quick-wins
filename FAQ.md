@@ -20,6 +20,8 @@ For services, the scope, requirements, total AUD price, exclusions, delivery tim
 
 The A$97 Blueprint has an [existing Stripe checkout](https://buy.stripe.com/4gM3cv0uX0sieh2d78dwc00?client_reference_id=ivn-blueprint-docs). The verified product ZIP is prepared for email delivery once payment is confirmed; this is not an instant-download service. Any necessary third-party integrations may have separate costs.
 
+The Blueprint is a **single A$97 AUD purchase**, not a subscription or recurring membership. If a bank statement looks unfamiliar or appears to describe a recurring payment, contact the business support email above with the date and amount (never send card numbers). Bank statement wording can vary by issuer.
+
 ## Can you demonstrate the approach?
 
 The local workflow proof uses fictional events: it detects duplicate events, handles conflicts, prevents a second draft and checks backup/restore. The [free Campaign Review Lab](https://samhiotisiddn-jpg.github.io/ironvision-store/campaign-review-lab.html) compares example aggregate results and estimates break-even in your browser. It is an educational tool, not a customer case study. We do not guarantee time savings, conversions, sales or revenue.
