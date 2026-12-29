@@ -16,6 +16,20 @@ A service business receives customer enquiries. The first stage is to record eac
 
 The local demonstration used fictional inputs and no external accounts. It did not send messages, create production ServiceM8 jobs or exercise real client data. An adapter to your actual software must be agreed and tested separately.
 
+## What a reliable enquiry workflow should prove
+
+If a form submission, email enquiry or booking request fails to become a usable record, it can cost the business a follow-up. Start with observable outcomes rather than a promise to automate everything.
+
+| Acceptance check for a future implementation | Evidence required |
+|---|---|
+| One valid enquiry becomes one usable record | Compare source event and destination record with a fictional example. |
+| Replaying the same event creates no extra record or message | Repeat the exact event after a restart; compare counts. |
+| Missing information goes to review | Submit a fictional enquiry without a required field; verify it does not become a ready job. |
+| Failed capture or notification is visible | Simulate a failure in an authorized test environment; check that the owner can see the failure and recover without guessing. |
+| The owner can pause and maintain the workflow | Verify business-owned access, documented recovery, and a handover checklist. |
+
+These are proposed acceptance criteria to agree with you; they are not claims that a live integration has passed. Time targets, concurrent submissions, third-party software permissions, and any recurring charges depend on the actual systems. The A$299 audit delivers a workflow map, a prioritized risk list and an implementation plan, including which tests would be needed. It does not include a production integration.
+
 ## The maths of a useful automation
 
 Before discussing a build, measure:
