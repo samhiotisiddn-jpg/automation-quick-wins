@@ -47,6 +47,6 @@ For an **A$299 fixed-scope automation audit**, tell us:
 
 No passwords, real customer records or API keys are needed for the first discussion.
 
-[Send an enquiry](mailto:sam.hiotis@gmail.com?subject=IronVision%20Nexus%20automation%20enquiry&body=Workflow%3A%0ASystems%3A%0AMonthly%20volume%20and%20time%3A%0ASuccess%20criteria%20%2F%20exceptions%3A%0ADesired%20outcome%20and%20timing%3A%0A)
+[Open the project enquiry form](https://samhiotis.wixforms.com/f/7543664809208710151) or [email an enquiry](mailto:sam.hiotis@gmail.com?subject=IronVision%20Nexus%20automation%20enquiry&body=Workflow%3A%0ASystems%3A%0AMonthly%20volume%20and%20time%3A%0ASuccess%20criteria%20%2F%20exceptions%3A%0ADesired%20outcome%20and%20timing%3A%0A)
 
 The audit covers one workflow, a written map, prioritised improvements, risks and an implementation roadmap. Confirm scope, delivery timing and the applicable payment route before paying. A separate build is quoted if needed.
