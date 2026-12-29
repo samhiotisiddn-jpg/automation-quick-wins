@@ -30,6 +30,9 @@ Illustrative cron scheduling notes for Linux and Termux. Check paths, permission
 
 **Current A$299 AI Automation Audit (AUD)**: one workflow, written map, prioritised improvements, risks and implementation roadmap. Typical delivery in 48–72 hours after scope, payment and required information are confirmed. Ask about your workflow before paying: [sam.hiotis@gmail.com](mailto:sam.hiotis@gmail.com?subject=IronVision%20Nexus%20automation%20enquiry).
 
+
+[See the tested workflow example, ROI calculation and structured project intake](WORKFLOW-AUDIT.md).
+
 ### Archived pricing references (not current offers)
 
 The following historical prices and destinations are retained for documentation only. They have not been reconciled to the current A$299 audit, and are not recommended checkout routes. Please use the enquiry link above to confirm the current scope and price before paying.
