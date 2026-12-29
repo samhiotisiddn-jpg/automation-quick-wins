@@ -1,23 +1,15 @@
-CRON RECIPES — the autonomy layer
-==================================
-Install:  crontab -e   (then paste the lines below)
-Verify:   crontab -l
+REVIEW FIRST — LOCAL, NOT AUTONOMOUS DISPATCH
+=============================================
+These Python 3.9+ examples do not poll services or send messages.
+Run from the repository root after tests:
+  python3 -m unittest discover -s tests -v
+  python3 reply_sorter.py examples/enquiry.eml
+  bash payment_ping.sh examples/checkout.json --link plink_demo --price price_demo --amount 9700
+  bash watchdog.sh examples/pm2.json
 
-# 1. Money ping — every 5 minutes
-*/5 * * * * $HOME/payment_ping.sh >> $HOME/money.log 2>&1
-
-# 2. Process watchdog — every 15 minutes
-*/15 * * * * $HOME/watchdog.sh >> $HOME/watchdog.log 2>&1
-
-# 3. Inbox intent sort — hourly at 7 past
-7 * * * * python3 $HOME/reply_sorter.py you@gmail.com app_password >> $HOME/leads.log 2>&1
-
-NOTES
------
-* Cron has no PATH — always use absolute paths in real usage.
-* Test each script by hand BEFORE cronning it: bash -x script.sh
-* On Android: this exact trio runs under Termux with the `cronie` package.
-  Keep the phone plugged in, disable battery optimization for Termux,
-  and on Android 12+ run once via adb:
-    adb shell "settings put global settings_enable_monitor_phantom_procs false"
-* Silence means green. Only failures should ever message you.
+Do not install legacy cron lines or use bash -x with credentials.
+If scheduling a private, periodic review of an authorized local export, use an absolute
+path and protect the export and output directory (umask 077). Check the actual exit code
+and the age and completeness of input. Do not mistake missing/stale data for health.
+Never pass secrets as arguments or export real customer data to this repository.
+No Android settings, PM2 service, Stripe, Gmail, or Telegram configuration is modified.

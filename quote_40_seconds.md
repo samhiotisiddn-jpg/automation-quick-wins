@@ -16,7 +16,7 @@ After scope and payment arrangements are agreed, provide the verified payment ro
 
 ## 4. Payment notification and customer onboarding
 
-The example `payment_ping.sh` polls recent Stripe charges and sends an operator notification to Telegram. It does **not** send a customer welcome email, verify a matching customer contract, or deliver purchased work. Treat it as an illustrative notification script only; verify positive payment status, secure credential handling, recipient permissions and idempotency before any live use. Keep customer data out of shared channels.
+The revised `payment_ping.sh` reviews a complete normalized Checkout export and reports aggregate candidates/holds/conflicts. It sends no messages and retrieves no Stripe data. The exact provider payment, line item, charge/refund/dispute status, payer and expected product must be reconciled before any order fulfilment.
 
 An independent onboarding step can prepare a customer welcome draft after the actual payment and agreed scope have been reconciled. Record the payment ID and delivery milestone, check whether the welcome has already been sent, and confirm any outbound communication before sending.
 
