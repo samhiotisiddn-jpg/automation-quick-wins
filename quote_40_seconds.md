@@ -1,21 +1,29 @@
-# Quote-to-Cash in 40 Seconds
+# Quote-to-cash workflow checklist
 
-The pipeline that takes a warm lead from "interested" to paid without you touching a keyboard.
+An illustrative workflow for moving a business enquiry toward an agreed engagement, verified payment and documented handover. It is not an automated checkout or fulfilment system, and the time to receive payment depends on the customer and provider.
 
-## The manual version you're replacing
+## 1. Intake
 
-Open Word → find last quote → edit → export PDF → attach → write email → wait → check bank → write welcome email → add to spreadsheet. ~25 minutes, three days of latency, two dropped steps.
+Collect a contact name, business email and concise description of the workflow needing improvement. Keep enquiries private; record a stable enquiry ID so repeat submissions can be recognised.
 
-## The 40-second pipeline
+## 2. Confirm scope and proposal
 
-1. **Intake (10s)** — one form, three fields: name, email, what they need. A $0 Google Form works. The entry lands in a spreadsheet/inbox.
-2. **Proposal (10s)** — template with three slots: their name, their problem in their words (paste from intake), one of three fixed tiers. Fixed tiers beat custom pricing: no negotiation loop, no scope creep.
-3. **Payment link (5s)** — paste the matching Stripe payment link. Payment links need no website, no invoice system, no code. The buyer pays by card in under a minute.
-4. **Auto-welcome (0s)** — the `payment_ping.sh` cron catches the charge; your welcome email template goes out while you're still on the phone with them.
+Describe the problem in the customer's words, the deliverables, required access, exclusions, price and delivery window. Review the proposal before sending. For the current IronVision Nexus A$299 workflow audit, see the [README](README.md#need-help-with-a-real-business-workflow) and enquire before payment.
 
-## Rules that make it work
+## 3. Payment
 
-- **Three tiers max.** Audit / build / full engagement. Choice paralysis kills more deals than price.
-- **The middle tier is the product.** Anchor high, entry low, sell the middle.
-- **Speed-to-lead beats copy.** A mediocre proposal in 5 minutes beats a perfect one tomorrow.
-- **Every paid charge gets a human-sounding welcome within 60 seconds.** That's the entire retention strategy at small scale.
+After scope and payment arrangements are agreed, provide the verified payment route for that engagement. Confirm the correct merchant account, offer, currency, payment status and amount with the provider. A link opening or an enquiry being received is not proof of payment or settlement.
+
+## 4. Payment notification and customer onboarding
+
+The example `payment_ping.sh` polls recent Stripe charges and sends an operator notification to Telegram. It does **not** send a customer welcome email, verify a matching customer contract, or deliver purchased work. Treat it as an illustrative notification script only; verify positive payment status, secure credential handling, recipient permissions and idempotency before any live use. Keep customer data out of shared channels.
+
+An independent onboarding step can prepare a customer welcome draft after the actual payment and agreed scope have been reconciled. Record the payment ID and delivery milestone, check whether the welcome has already been sent, and confirm any outbound communication before sending.
+
+## Operating checks
+
+- Keep one active offer and a clear scope for each engagement.
+- Deduplicate inbound enquiries and payment events.
+- Hold conflicting or incomplete records for review.
+- Distinguish paid, settled, signed and delivered; do not infer one from another.
+- Do not promise immediate or automatic delivery unless tested for that specific offer.
