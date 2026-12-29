@@ -23,6 +23,7 @@ The checkout command requires a complete normalized export with the exact expect
 ## What changed
 The earlier examples accepted email credentials as command-line arguments, inspected full email headers, treated general paid charges as order evidence, sent details to a Telegram channel and restarted broad sets of PM2 processes. Those historical execution modes have been retired; these filenames now operate on expressly supplied local exports and return bounded aggregate review. Remove old cron entries rather than assuming they continue to behave the same way. Preserve exports privately, and do not commit live customer data or API secrets.
 
+- [Reproduce the local checkout replay and review demonstration](REPRODUCIBLE-REVIEW.md)
 - [Workflow example, value calculation and intake](WORKFLOW-AUDIT.md)
 - [Quote-to-cash checklist](quote_40_seconds.md)
 - [Campaign pilot](CAMPAIGN-PILOT.md)

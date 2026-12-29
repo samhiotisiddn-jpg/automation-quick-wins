@@ -31,3 +31,9 @@ No nearby Wi-Fi/device identifier tracking, location trails, fingerprinting or h
 ## What if a purchase has a problem?
 
 Use the project enquiry form or verified email to describe the issue. We will review the actual purchase and agreed scope. Nothing in these explanations limits rights or remedies that cannot lawfully be excluded under Australian Consumer Law.
+
+## What proof of purchase and data handling should I expect?
+
+For a verified purchase, we distinguish the actual payment date, amount, specific product and when it was supplied. If email delivery is still pending, we will not record delivery as complete. A payment acknowledgement is distinct from the supply record and from bank settlement. Proof of purchase will identify the seller and relevant verified transaction details. Tax invoices are separate and depend on applicable verified tax treatment. [Australian consumer receipt guidance](https://www.accc.gov.au/business/selling-products-and-services/receipts-bills-proof-of-purchase).
+
+The existing enquiry form and business mailbox receive only the contact and scope details needed to respond. The optional acquisition-source choice is a broad category, not marketing consent or a personal tracking identifier. Stripe hosts card checkout; do not send payment-card details or credentials through email or the form. Ask for assistance through the same support channels listed above if details need correction or a delivery is missing. This describes the intended current intake process, not a claim that every third-party platform has zero data collection.
