@@ -28,10 +28,10 @@ Illustrative cron scheduling notes for Linux and Termux. Check paths, permission
 
 ## Need help with a real business workflow?
 
-**Current A$299 AI Automation Audit (AUD)**: one workflow, written map, prioritised improvements, risks and implementation roadmap. Typical delivery in 48–72 hours after scope, payment and required information are confirmed. Ask about your workflow before paying: [sam.hiotis@gmail.com](mailto:sam.hiotis@gmail.com?subject=IronVision%20Nexus%20automation%20enquiry).
+**Current A$299 AI Automation Audit (AUD)**: one workflow, written map, prioritised improvements, risks and implementation roadmap. Typical delivery in 48–72 hours after scope, payment and required information are confirmed. Ask about your workflow before paying: [project enquiry form](https://samhiotis.wixforms.com/f/7543664809208710151) or [sam.hiotis@gmail.com](mailto:sam.hiotis@gmail.com?subject=IronVision%20Nexus%20automation%20enquiry).
 
 
-[See the tested workflow example, ROI calculation and structured project intake](WORKFLOW-AUDIT.md).
+[See the tested workflow example, ROI calculation and structured project intake](WORKFLOW-AUDIT.md). Also see the [campaign pilot](CAMPAIGN-PILOT.md) and [customer FAQ](FAQ.md).
 
 ### Archived pricing references (not current offers)
 
