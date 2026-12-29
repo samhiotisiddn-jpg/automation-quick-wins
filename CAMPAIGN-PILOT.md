@@ -13,6 +13,8 @@ For printers, signage businesses, local marketing agencies and event operators w
 
 IronVision has tested a local redirect counter and aggregate reporting engine with synthetic requests. We also configured campaign tags on our own existing Blueprint checkout. Our current direct-checkout campaign data measures provider-created sessions and paid orders, **not** all clicks, unique people or footfall. A client-specific first-party traffic endpoint needs authorized hosting and deployment testing; it is not promised as live until verified.
 
+**Try the free technical worksheet:** [Campaign Review Lab](https://samhiotisiddn-jpg.github.io/ironvision-store/campaign-review-lab.html). Compare synthetic or your own aggregate-only counts and costs, calculate break-even and test whether a randomized paired comparison supports a difference. It runs locally in your browser and does not transmit your entries. This is an educational demonstration, not a case study or a live tracking service.
+
 ## Privacy and measurement
 
 No nearby device tracking, Wi-Fi identifier collection, GPS trails, fingerprinting or hidden tracking pixels. The campaign label represents the placement, not a person. Public regional coverage and business-count data may provide context, but cannot establish individual behavior or sales intent. No guarantee of increased conversion or revenue.
