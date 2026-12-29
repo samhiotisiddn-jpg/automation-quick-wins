@@ -1,38 +1,38 @@
 # Automation Quick Wins for Small Business
 
-Five copy-paste scripts that each kill a real weekly time-drain. No frameworks, no SaaS subscriptions — Python standard library and one cron daemon.
-
-Built and used in production by **IronVision Nexus** (Albury NSW, Australia).
+Five examples and operational notes for reducing repetitive administrative work, maintained by **IronVision Nexus** (Albury NSW, Australia). Review configuration, access and failure handling before using them in a live environment; external service accounts may still be required.
 
 ---
 
 ## 1. `reply_sorter.py` — the follow-up leak fixer
 
-Scans your Gmail inbox via IMAP every hour, classifies unread replies by intent (hot / question / not-now), and prints the ones that need you *today*. Leads answered in 5 minutes convert; at 5 hours they're gone.
-
-```bash
-python3 reply_sorter.py you@gmail.com your_app_password
-```
+An example that classifies unread replies by intent for manual review. The current example accepts credentials on the command line; avoid running it with real credentials until you have adapted it to a secure credential store.
 
 ## 2. `payment_ping.sh` — "did they pay?" killer
 
-Polls Stripe every 5 minutes from cron. New paid charge → instant Telegram message to your phone + append-only money ledger. Buyers get acknowledged in 60 seconds, even at 2am.
+An example of checking Stripe payments and notifying a Telegram channel. Verify the correct account, paid status, duplicate handling and access permissions before relying on it for fulfilment.
 
 ## 3. `watchdog.sh` — the 2am restart you don't wake up for
 
-Keeps every background process alive; messages you only when it *can't* fix something. Silence means green.
+An example process supervisor. Review the exact restart targets before applying it; absence of a notification is not evidence of healthy service.
 
 ## 4. `quote_40_seconds.md` — quote-to-cash checklist
 
-The exact pipeline that takes a lead from "interested" to paid invoice in 40 seconds: intake form → generated proposal → payment link → auto welcome email.
+A quote-to-cash workflow outline: intake → agreed proposal → verified payment → delivery coordination. Timing depends on the buyer and payment provider.
 
 ## 5. `cron_recipes.txt` — the autonomy layer
 
-The three crontab lines that run all of the above on any Linux box (or an Android phone with Termux — my whole business runs on one).
+Illustrative cron scheduling notes for Linux and Termux. Check paths, permissions and secret handling before enabling scheduled jobs.
 
 ---
 
-## Want it done for you?
+## Need help with a real business workflow?
+
+**Current A$299 AI Automation Audit (AUD)**: one workflow, written map, prioritised improvements, risks and implementation roadmap. Typical delivery in 48–72 hours after scope, payment and required information are confirmed. Ask about your workflow before paying: [sam.hiotis@gmail.com](mailto:sam.hiotis@gmail.com?subject=IronVision%20Nexus%20automation%20enquiry).
+
+### Earlier package references
+
+The payment links below are retained from earlier published offerings. Confirm scope, price and availability before using them.
 
 - **Automation Audit — $99 AUD**: your stack mapped, hours-burned found, fix plan in 48h → https://buy.stripe.com/9B69ATgC01Ln9dTequ3gm06
 - **Systems Package — $499 AUD**: top 3 fixes built end-to-end → https://buy.stripe.com/4gMdR9clK0Hj3Tz5TY3gm00
