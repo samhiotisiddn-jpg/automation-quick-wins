@@ -30,16 +30,14 @@ Illustrative cron scheduling notes for Linux and Termux. Check paths, permission
 
 **Current A$299 AI Automation Audit (AUD)**: one workflow, written map, prioritised improvements, risks and implementation roadmap. Typical delivery in 48–72 hours after scope, payment and required information are confirmed. Ask about your workflow before paying: [sam.hiotis@gmail.com](mailto:sam.hiotis@gmail.com?subject=IronVision%20Nexus%20automation%20enquiry).
 
-### Earlier package references
+### Archived pricing references (not current offers)
 
-The payment links below are retained from earlier published offerings. Confirm scope, price and availability before using them.
+The following historical prices and destinations are retained for documentation only. They have not been reconciled to the current A$299 audit, and are not recommended checkout routes. Please use the enquiry link above to confirm the current scope and price before paying.
 
-- **Automation Audit — $99 AUD**: your stack mapped, hours-burned found, fix plan in 48h → https://buy.stripe.com/9B69ATgC01Ln9dTequ3gm06
-- **Systems Package — $499 AUD**: top 3 fixes built end-to-end → https://buy.stripe.com/4gMdR9clK0Hj3Tz5TY3gm00
-- **Build Sprint — $1,999 AUD**: one week, your manual loop gone → https://buy.stripe.com/6oU8wP99y75H4XD2HM3gm04
-- **Full Engagement — $4,999 AUD** → https://buy.stripe.com/3cIeVdgC075HfCh5TY3gm05
-
-Questions: sam.hiotis@gmail.com
+- Earlier Automation Audit — A$99: `https://buy.stripe.com/9B69ATgC01Ln9dTequ3gm06`
+- Earlier Systems Package — A$499: `https://buy.stripe.com/4gMdR9clK0Hj3Tz5TY3gm00`
+- Earlier Build Sprint — A$1,999: `https://buy.stripe.com/6oU8wP99y75H4XD2HM3gm04`
+- Earlier Full Engagement — A$4,999: `https://buy.stripe.com/3cIeVdgC075HfCh5TY3gm05`
 
 ## License
 
