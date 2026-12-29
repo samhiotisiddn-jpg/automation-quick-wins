@@ -18,7 +18,7 @@ The form is an enquiry, not a purchase or a marketing subscription.
 
 For services, the scope, requirements, total AUD price, exclusions, delivery timing, support and approved payment arrangements are confirmed before work or payment. A distinct implementation requires a separate quote. The current audit and proposed pilot are enquiry-first; do not use an older, unrelated checkout link.
 
-The A$97 Blueprint has an [existing Stripe checkout](https://buy.stripe.com/4gM3cv0uX0sieh2d78dwc00). The verified product ZIP is prepared for email delivery once payment is confirmed; this is not an instant-download service. Any necessary third-party integrations may have separate costs.
+The A$97 Blueprint has an [existing Stripe checkout](https://buy.stripe.com/4gM3cv0uX0sieh2d78dwc00?client_reference_id=ivn-blueprint-docs). The verified product ZIP is prepared for email delivery once payment is confirmed; this is not an instant-download service. Any necessary third-party integrations may have separate costs.
 
 ## Can you demonstrate the approach?
 
