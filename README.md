@@ -1,5 +1,14 @@
 # Automation Quick Wins for Small Business
-Practical, dependency-free Python review utilities from IronVision Nexus (Albury NSW). Start with evidence before connecting live business systems.
+Practical, dependency-free Python review utilities from IronVision Nexus (Albury, NSW). Check enquiry handling, checkout exports, process reliability and workflow capacity before connecting live business systems.
+
+| Start here | What you can review locally |
+|---|---|
+| `reply_sorter.py` | A synthetic email enquiry category without exposing the sender or body |
+| `payment_ping.sh` | Matching checkout candidates, replay deduplication and exceptions |
+| `watchdog.sh` | Process health from an explicitly supplied PM2 export |
+| `review_tools.py roi` | Estimated time and capacity value under your own assumptions |
+
+For business workflow assessment, see the [A$299 AI Automation Audit example, acceptance checks and intake](WORKFLOW-AUDIT.md). For developer reference, run the free examples below.
 
 ## Try the examples in two minutes
 Requires Python 3.9+; the wrapper scripts also require Bash. No API key or network connection is needed.
