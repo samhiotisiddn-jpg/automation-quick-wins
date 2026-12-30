@@ -49,6 +49,15 @@ Simple payback in months = I / monthly net benefit, when benefit is greater than
 
 Example for illustration only: 80 enquiries per month, 12 minutes reduced to 5, A$35/hour, A$0 added monthly cost. The estimate is 9.33 hours and approximately A$327 per month of staff capacity value before other costs. Actual results depend on measured volume, error rate, access and operating expenses. We do not guarantee savings.
 
+## What happens after the enquiry
+
+A typical fictional intake is `E-001` (complete), an exact replay of `E-001` (duplicate), `E-002` (missing a required job description), then a reply to `E-001`. The proposed acceptance outcome is one reviewable record for E-001, no extra record from replay, E-002 held for missing details, and the reply linked to the existing record. A simulated authorized destination outage should be visible and allow safe recovery. This sequence illustrates requirements; it is **not** evidence of a deployed customer integration.
+
+1. We confirm the workflow, authorized system owner, decision-maker, budget and acceptance criteria.
+2. We agree the one-workflow scope, price, payment route and expected delivery date in writing. Do not send passwords, API keys or actual customer records.
+3. After confirmed payment and necessary information, we prepare the written assessment and recommendations. Any production integration is separately scoped and quoted.
+4. We check the agreed deliverables with you and document the handover. A genuine reply or support request stays in the same thread; opt-outs are respected.
+
 ## Start a scoped enquiry
 
 For an **A$299 fixed-scope automation audit**, tell us:
