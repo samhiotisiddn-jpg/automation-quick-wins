@@ -16,6 +16,21 @@ A service business receives customer enquiries. The first stage is to record eac
 
 The local demonstration used fictional inputs and no external accounts. It did not send messages, create production ServiceM8 jobs or exercise real client data. An adapter to your actual software must be agreed and tested separately.
 
+## Verified demonstration: review before a CRM write (31 December 2026)
+
+The latest synthetic test has two distinct parts:
+
+| Proof | Actual result |
+|---|---|
+| n8n batch review | Imported and executed in an isolated n8n 2.50.22 runtime: six fictional events, two ready for review, one duplicate, one incomplete and two conflicting. |
+| Durable Python/SQLite review | 20 automated checks passed, including 16 independent concurrent processes submitting the same fictional event: one review candidate, 15 duplicates. |
+| Changed or missing inputs | Changed payloads are held as conflicts; incomplete inputs are held for review. |
+| Recovery | A simulated transaction failure rolled back; a backup restored with its original key recognized the replay. |
+
+The two components were tested separately, **not** deployed to a live CRM or connected to each other. Twelve JavaScript checks also passed for the n8n batch logic. No real customer records, paid model calls, outbound messages or third-party CRM writes were involved. These are reproducible engineering tests, not customer case studies or proof of exactly-once delivery.
+
+If you're commissioning an integration, the useful first question is: can one existing form, one destination and one stable event ID be mapped with a secure, authorized test environment? [Request a scoped one-workflow assessment](https://samhiotis.wixforms.com/f/7543664809208710151).
+
 ## What a reliable enquiry workflow should prove
 
 If a form submission, email enquiry or booking request fails to become a usable record, it can cost the business a follow-up. Start with observable outcomes rather than a promise to automate everything.
